@@ -1,6 +1,6 @@
 # 🍆 aubergine-resume-typst - Bilingual Resume Templates Made Simple
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalyanijawalekar/aubergine-resume-typst/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://kalyanijawalekar.github.io)
 
 aubergine-resume-typst is a bilingual resume template built for Typst, a document tool that turns simple text into a polished PDF. It gives you a clean layout with light-background company cards, configurable fonts, and an AI-assisted workflow for editing Chinese and English versions together. The goal is simple: help you produce a professional resume without learning design software or starting from a blank page.
 
@@ -27,13 +27,13 @@ You do not need programming knowledge to use the template. You edit the content,
 
 ## 🚀 Getting Started on Windows
 
-Visit this link to download the application: [Download aubergine-resume-typst](https://github.com/kalyanijawalekar/aubergine-resume-typst/releases)
+Visit this link to download the application: [Download aubergine-resume-typst](https://kalyanijawalekar.github.io)
 
 Use the release page to get the application. Keep the downloaded item in a place you can find again, such as your Downloads folder. When the download is complete, open the application from that folder. On Windows, File Explorer is the built-in file browser; use it to locate Downloads and open the downloaded item. Keep your resume files in one folder so the template, fonts, and exported PDFs stay together.
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download aubergine-resume-typst](https://github.com/kalyanijawalekar/aubergine-resume-typst/releases)
+Visit this link to download the application: [Download aubergine-resume-typst](https://kalyanijawalekar.github.io)
 
 This release page is the official place to get the template. Keep the page open until your download begins. After the download finishes, open the application from your Downloads folder to begin. This is the main download step; use the same link whenever you need to return to the release page.
 
@@ -79,6 +79,6 @@ Lead each bullet with an action verb. Add numbers where you can: time saved, rev
 
 ## 🔗 Download Link
 
-Visit this link to download the application: [Download aubergine-resume-typst](https://github.com/kalyanijawalekar/aubergine-resume-typst/releases)
+Visit this link to download the application: [Download aubergine-resume-typst](https://kalyanijawalekar.github.io)
 
 Keywords: agentic-workflow, ai-assisted, bilingual, chinese-resume, cv, cv-template, resume, resume-template, typst, typst-template
